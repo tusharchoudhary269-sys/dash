@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI/ML Engineer Deep Progress Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    padding: 25px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.progress-box {
+    background: #111;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    background: #333;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 30px;
+    width: 0%;
+    background: linear-gradient(90deg, #00f260, #0575e6);
+    text-align: center;
+    line-height: 30px;
+    font-weight: bold;
+    transition: width 0.7s ease;
+}
+
+.task {
+    background: #1b3c59;
+    padding: 12px 18px;
+    margin: 8px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.task:hover {
+    background: #3a86ff;
+    transform: scale(1.02);
+}
+
+.task.completed {
+    background: #2ecc71;
+    cursor: default;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>🤖 AI / ML Engineer — Full Deep Progress Dashboard</h1>
+
+<div class="progress-box">
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill">0%</div>
+    </div>
+    <h2 id="progressText">Progress: 0%</h2>
+</div>
+
+<!-- PHASE 0 -->
+<div class="section">
+<h2>🟢 Phase 0: Programming & CS</h2>
+<div class="task" onclick="done(this,2)">Python Basics (2%)</div>
+<div class="task" onclick="done(this,2)">OOP in Python (2%)</div>
+<div class="task" onclick="done(this,2)">DSA Basics (2%)</div>
+<div class="task" onclick="done(this,2)">Time & Space Complexity (2%)</div>
+<div class="task" onclick="done(this,2)">SQL Basics (2%)</div>
+</div>
+
+<!-- PHASE 1 -->
+<div class="section">
+<h2>🟡 Phase 1: Math for AI</h2>
+<div class="task" onclick="done(this,3)">Linear Algebra (Vectors, Matrices) (3%)</div>
+<div class="task" onclick="done(this,2)">Eigen Values & PCA Math (2%)</div>
+<div class="task" onclick="done(this,3)">Probability Theory (3%)</div>
+<div class="task" onclick="done(this,3)">Statistics (Mean, Variance, CI) (3%)</div>
+<div class="task" onclick="done(this,2)">Calculus & Gradients (2%)</div>
+</div>
+
+<!-- PHASE 2 -->
+<div class="section">
+<h2>🔵 Phase 2: Data Analysis</h2>
+<div class="task" onclick="done(this,2)">NumPy Deep (2%)</div>
+<div class="task" onclick="done(this,3)">Pandas Data Cleaning (3%)</div>
+<div class="task" onclick="done(this,2)">EDA Techniques (2%)</div>
+<div class="task" onclick="done(this,2)">Data Visualization (2%)</div>
+<div class="task" onclick="done(this,1)">Handling Missing / Outliers (1%)</div>
+</div>
+
+<!-- PHASE 3 -->
+<div class="section">
+<h2>🟣 Phase 3: Machine Learning Core</h2>
+<div class="task" onclick="done(this,3)">Linear & Logistic Regression (3%)</div>
+<div class="task" onclick="done(this,3)">Decision Tree & Random Forest (3%)</div>
+<div class="task" onclick="done(this,2)">SVM (2%)</div>
+<div class="task" onclick="done(this,2)">KNN (2%)</div>
+<div class="task" onclick="done(this,2)">Naive Bayes (2%)</div>
+<div class="task" onclick="done(this,2)">Clustering (KMeans, DBSCAN) (2%)</div>
+<div class="task" onclick="done(this,1)">PCA & Dim Reduction (1%)</div>
+<div class="task" onclick="done(this,1)">Bias–Variance Tradeoff (1%)</div>
+</div>
+
+<!-- PHASE 4 -->
+<div class="section">
+<h2>🔴 Phase 4: Deep Learning</h2>
+<div class="task" onclick="done(this,3)">Neural Networks & Backprop (3%)</div>
+<div class="task" onclick="done(this,3)">ANN Architecture (3%)</div>
+<div class="task" onclick="done(this,3)">CNN (Vision Models) (3%)</div>
+<div class="task" onclick="done(this,2)">RNN / LSTM / GRU (2%)</div>
+<div class="task" onclick="done(this,2)">Optimizers & Loss Functions (2%)</div>
+<div class="task" onclick="done(this,2)">Overfitting & Regularization (2%)</div>
+</div>
+
+<!-- PHASE 5 -->
+<div class="section">
+<h2>🟠 Phase 5: Advanced AI</h2>
+<div class="task" onclick="done(this,3)">NLP (TF-IDF, Word2Vec) (3%)</div>
+<div class="task" onclick="done(this,3)">Transformers & Attention (3%)</div>
+<div class="task" onclick="done(this,2)">Computer Vision Pipelines (2%)</div>
+<div class="task" onclick="done(this,2)">Time Series Forecasting (2%)</div>
+<div class="task" onclick="done(this,2)">Recommendation Systems (2%)</div>
+</div>
+
+<!-- PHASE 6 -->
+<div class="section">
+<h2>⚙️ Phase 6: MLOps & Deployment</h2>
+<div class="task" onclick="done(this,2)">Git & GitHub (2%)</div>
+<div class="task" onclick="done(this,2)">Model Deployment (Flask/FastAPI) (2%)</div>
+<div class="task" onclick="done(this,1)">Docker Basics (1%)</div>
+<div class="task" onclick="done(this,1)">Model Monitoring (1%)</div>
+</div>
+
+<!-- PHASE 7 -->
+<div class="section">
+<h2>🏆 Phase 7: Projects & Interview</h2>
+<div class="task" onclick="done(this,2)">End-to-End ML Project (2%)</div>
+<div class="task" onclick="done(this,2)">Deep Learning Project (2%)</div>
+<div class="task" onclick="done(this,1)">Resume + Portfolio (1%)</div>
+<div class="task" onclick="done(this,1)">Mock Interview (1%)</div>
+</div>
+
+</div>
+
+<script>
+let progress = 0;
+
+function done(el, value) {
+    if (el.classList.contains("completed")) return;
+
+    progress += value;
+    if (progress > 100) progress = 100;
+
+    document.getElementById("progressFill").style.width = progress + "%";
+    document.getElementById("progressFill").innerText = progress + "%";
+    document.getElementById("progressText").innerText = "Progress: " + progress + "%";
+
+    el.classList.add("completed");
+    el.innerHTML += " ✅";
+}
+</script>
+
+</body>
+</html>
